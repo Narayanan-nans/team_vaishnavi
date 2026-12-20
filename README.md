@@ -4,7 +4,17 @@ A local React and TypeScript dashboard with a Python FastAPI backend and OpenVIN
 
 ## Run locally
 
-Run these PowerShell commands from this folder with Python 3.10+ and Node.js 22 installed.
+With Python 3.10 or later, run this from the project folder:
+
+```powershell
+python launcher.py
+```
+
+The launcher creates `.venv` if needed, installs missing dependencies, builds the React frontend, and starts FastAPI. It opens [FreshScope](http://127.0.0.1:8000) in your browser when the server is ready. Press Ctrl+C in the launcher terminal to stop it.
+
+The launcher uses Node.js 22 or later with npm. On Windows it installs a portable copy in `.node` if needed. On other platforms, install Node.js and npm before launching.
+
+### Manual setup and frontend development
 
 ```powershell
 python -m venv .venv
